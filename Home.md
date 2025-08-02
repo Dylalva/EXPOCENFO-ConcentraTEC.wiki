@@ -21,7 +21,7 @@ Bienvenido al centro de documentación del sistema de diagnóstico ergonómico i
 - **[Código Fuente ESP32](https://github.com/Dylalva/EXPOCENFO-ConcentraTEC/tree/main/software/ESP32/)** - Archivos de código y configuración
 
 #### Servidor MCP (Backend)
-- **[Despliegue en Render](MCP-RENDER.md)** - Guía para desplegar el servidor FastAPI en la nube
+- **[Despliegue en Render](MCP-RENDER)** - Guía para desplegar el servidor FastAPI en la nube
 - **[Código Fuente MCP](https://github.com/Dylalva/EXPOCENFO-ConcentraTEC/tree/main/software/mcp/)** - Archivos del servidor backend
 
 ### 🔑 Configuración y APIs
@@ -36,7 +36,7 @@ Bienvenido al centro de documentación del sistema de diagnóstico ergonómico i
 ## 🚀 Guía de Inicio Rápido
 
 ### Para Desarrolladores
-1. **Configuración inicial**: Lee el [Avance Preliminar](Avance_Preliminar_CDIO.md) para entender el contexto
+1. **Configuración inicial**: Lee el [Avance Preliminar](Avance_Preliminar_CDIO) para entender el contexto
 2. **Hardware**: Consulta [Componentes](COMPONENTES) para conocer los sensores necesarios
 3. **API Setup**: Sigue la [Guía de API Key](GEMINI_API_KEY) para configurar Gemini
 4. **Backend**: Despliega el servidor con [MCP-Render](MCP-RENDER)
