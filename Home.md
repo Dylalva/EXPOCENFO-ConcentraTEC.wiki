@@ -5,30 +5,30 @@ Bienvenido al centro de documentación del sistema de diagnóstico ergonómico i
 ## 🗂️ Índice de Documentación
 
 ### 📋 Documentación General
-- **[README Principal](../README.md)** - Descripción general del proyecto y arquitectura
-- **[Avance Preliminar CDIO](Avance_Preliminar_CDIO.md)** - Información detallada del proyecto, objetivos y plan de trabajo
-- **[Arquitectura del Sistema](../ARCHITECTURE.md)** - Vista técnica de la arquitectura y componentes
-- **[Guía de Contribución](../CONTRIBUTING.md)** - Normas para colaborar en el proyecto
+- **[README Principal](https://github.com/Dylalva/EXPOCENFO-ConcentraTEC)** - Descripción general del proyecto y arquitectura
+- **[Avance Preliminar CDIO](Avance_Preliminar_CDIO)** - Información detallada del proyecto, objetivos y plan de trabajo
+- **[Arquitectura del Sistema(ARCHITECTURE)** - Vista técnica de la arquitectura y componentes
+- **[Guía de Contribución](CONTRIBUTING)** - Normas para colaborar en el proyecto
 
 ### 🔧 Hardware y Componentes
-- **[Componentes del Sistema](COMPONENTES.md)** - Descripción detallada de sensores, microcontroladores y actuadores
-- **[Esquemas de Hardware](../hardware/)** - Diagramas de conexión y archivos CAD/PCB
+- **[Componentes del Sistema](COMPONENTES)** - Descripción detallada de sensores, microcontroladores y actuadores
+- **[Esquemas de Hardware](https://github.com/Dylalva/EXPOCENFO-ConcentraTEC/tree/main/hardware)** - Diagramas de conexión y archivos CAD/PCB
 
 ### 💻 Software y Desarrollo
 
 #### ESP32 (Microcontrolador)
 - **[Código ESP32](CODE-ESP32.md)** - Guía completa para programar y configurar el ESP32
-- **[Código Fuente ESP32](../software/ESP32/)** - Archivos de código y configuración
+- **[Código Fuente ESP32](https://github.com/Dylalva/EXPOCENFO-ConcentraTEC/tree/main/software/ESP32/)** - Archivos de código y configuración
 
 #### Servidor MCP (Backend)
 - **[Despliegue en Render](MCP-RENDER.md)** - Guía para desplegar el servidor FastAPI en la nube
-- **[Código Fuente MCP](../software/mcp/)** - Archivos del servidor backend
+- **[Código Fuente MCP](https://github.com/Dylalva/EXPOCENFO-ConcentraTEC/tree/main/software/mcp/)** - Archivos del servidor backend
 
 ### 🔑 Configuración y APIs
-- **[API Key de Gemini](GEMINI_API_KEY.md)** - Guía paso a paso para obtener y configurar la clave de API de Google Gemini
+- **[API Key de Gemini](GEMINI_API_KEY)** - Guía paso a paso para obtener y configurar la clave de API de Google Gemini
 
 ### 🖼️ Recursos Visuales
-- **[Figuras y Capturas](figures/)** - Imágenes de apoyo para la documentación
+- **[Figuras y Capturas](https://github.com/Dylalva/EXPOCENFO-ConcentraTEC/tree/main/docs/figures/)** - Imágenes de apoyo para la documentación
   - `api-key.png` - Captura del proceso de generación de API key
   - `pagina-inicio-apikey.png` - Página inicial de AI Studio
   - `pagina-inicio.png` - Interfaz principal
@@ -37,14 +37,14 @@ Bienvenido al centro de documentación del sistema de diagnóstico ergonómico i
 
 ### Para Desarrolladores
 1. **Configuración inicial**: Lee el [Avance Preliminar](Avance_Preliminar_CDIO.md) para entender el contexto
-2. **Hardware**: Consulta [Componentes](COMPONENTES.md) para conocer los sensores necesarios
-3. **API Setup**: Sigue la [Guía de API Key](GEMINI_API_KEY.md) para configurar Gemini
-4. **Backend**: Despliega el servidor con [MCP-Render](MCP-RENDER.md)
-5. **ESP32**: Programa el microcontrolador con [CODE-ESP32](CODE-ESP32.md)
+2. **Hardware**: Consulta [Componentes](COMPONENTES) para conocer los sensores necesarios
+3. **API Setup**: Sigue la [Guía de API Key](GEMINI_API_KEY) para configurar Gemini
+4. **Backend**: Despliega el servidor con [MCP-Render](MCP-RENDER)
+5. **ESP32**: Programa el microcontrolador con [CODE-ESP32](CODE-ESP32)
 
 ### Para Usuarios Finales
-1. **Descripción del sistema**: [README Principal](../README.md)
-2. **Funcionalidades**: [Avance Preliminar](Avance_Preliminar_CDIO.md) - Sección de objetivos
+1. **Descripción del sistema**: [README Principal](https://github.com/Dylalva/EXPOCENFO-ConcentraTEC/)
+2. **Funcionalidades**: [Avance Preliminar](Avance_Preliminar_CDIO) - Sección de objetivos
 
 ## 🔄 Flujo del Sistema
 
@@ -78,19 +78,19 @@ docs/
 ## 🎯 Casos de Uso por Rol
 
 ### 👨‍💻 Desarrollador de Hardware
-- [Componentes](COMPONENTES.md) → [CODE-ESP32](CODE-ESP32.md) → [Arquitectura](../ARCHITECTURE.md)
+- [Componentes](COMPONENTES) → [CODE-ESP32](CODE-ESP32) → [Arquitectura](ARCHITECTURE)
 
 ### 👩‍💻 Desarrollador de Backend
-- [MCP-Render](MCP-RENDER.md) → [API Key](GEMINI_API_KEY.md) → [Código MCP](../software/mcp/)
+- [MCP-Render](MCP-RENDER) → [API Key](GEMINI_API_KEY) → [Código MCP](https://github.com/Dylalva/EXPOCENFO-ConcentraTEC/tree/main/software/MCP/)
 
 ### 🏢 Implementador del Sistema
-- [README Principal](../README.md) → [Avance Preliminar](Avance_Preliminar_CDIO.md) → [Guías específicas]
+- [README Principal](https://github.com/Dylalva/EXPOCENFO-ConcentraTEC) → [Avance Preliminar](Avance_Preliminar_CDIO) → [Guías específicas]
 
 ### 🔬 Investigador/Evaluador
-- [Avance Preliminar](Avance_Preliminar_CDIO.md) → [Arquitectura](../ARCHITECTURE.md) → [Componentes](COMPONENTES.md)
+- [Avance Preliminar](Avance_Preliminar_CDIO) → [Arquitectura](ARCHITECTURE) → [Componentes](COMPONENTES)
 
 ## 🆘 Soporte y Contribución
 
 - **Problemas técnicos**: Consulta la documentación específica del componente
-- **Contribuciones**: Lee [CONTRIBUTING.md](../CONTRIBUTING.md)
-- **Arquitectura**: Revisa [ARCHITECTURE.md](../ARCHITECTURE.md)
+- **Contribuciones**: Lee [CONTRIBUTING.md](CONTRIBUTING)
+- **Arquitectura**: Revisa [ARCHITECTURE.md](ARCHITECTURE)
