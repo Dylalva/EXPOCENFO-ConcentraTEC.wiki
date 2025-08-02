@@ -17,7 +17,7 @@ Bienvenido al centro de documentación del sistema de diagnóstico ergonómico i
 ### 💻 Software y Desarrollo
 
 #### ESP32 (Microcontrolador)
-- **[Código ESP32](CODE-ESP32.md)** - Guía completa para programar y configurar el ESP32
+- **[Código ESP32](CODE-ESP32)** - Guía completa para programar y configurar el ESP32
 - **[Código Fuente ESP32](https://github.com/Dylalva/EXPOCENFO-ConcentraTEC/tree/main/software/ESP32/)** - Archivos de código y configuración
 
 #### Servidor MCP (Backend)
